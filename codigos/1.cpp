@@ -16,7 +16,7 @@ int EncontrarMaximo(int datos[], int cantidadElementos)
 
     return mayorDelResto;
 }
-
+// S
 int main()
 {
     int datos[] = {15, 8, 32, 21, 45, 12};
